@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Booking</title>
+    <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+
+<div class="booking-container">
+    <h2>Book Event</h2>
+
+    <form onsubmit="confirmBooking(event)">
+        <input type="text" id="eventName" readonly>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="number" placeholder="Tickets" min="1" required>
+
+        <h3>Select Seats</h3>
+        <div class="seats" id="seats"></div>
+
+        <button type="submit">Confirm Booking</button>
+    </form>
+</div>
+
+<script src="booking.js"></script>
+</body>
+</html>

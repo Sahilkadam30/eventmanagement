@@ -1,0 +1,55 @@
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.booking-container {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 350px;
+}
+
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.seats {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    margin: 10px 0;
+}
+
+.seat {
+    padding: 10px;
+    background: #e5e7eb;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.seat.selected {
+    background: #22c55e;
+    color: white;
+}
+
+.seat.booked {
+    background: #ef4444;
+    color: white;
+    cursor: not-allowed;
+}
+

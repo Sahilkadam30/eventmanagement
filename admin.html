@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="admin-container">
+    <h2>Admin Event Management</h2>
+
+    <form onsubmit="addEvent(event)">
+        <input type="text" id="title" placeholder="Event Title" required>
+        <input type="text" id="category" placeholder="Category" required>
+        <input type="text" id="price" placeholder="Price" required>
+        <button>Add Event</button>
+    </form>
+
+    <ul id="eventList"></ul>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
